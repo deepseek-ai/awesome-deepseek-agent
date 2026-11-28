@@ -37,6 +37,7 @@ Each guide walks through installation, configuration, and first run — so you c
 | **Qoder** | Agentic coding product available as IDE, CLI, and JetBrains Plugin, with built-in DeepSeek models and custom-model support via API keys. | [Guide](./docs/qoder.md) |
 | **Qwen Code** | Coding agent CLI by the Alibaba Qwen team — now with built-in DeepSeek provider support. | [Guide](./docs/qwen_code.md) |
 | **Reasonix**    | DeepSeek-native coding agent that runs in the terminal — cache-first loop, MCP-native.                      | [Guide](./docs/reasonix.md)    |
+| **Sol Next** | Open-source (Apache-2.0) System-0 Android 10–16 agent (`v0.1.0-beta`, HarmonyOS not supported) & research paper focused on speed (`0.145 s`) and token efficiency (`-90.7%` to `-100%`), pure BYOK + Rust MCP server. | [Guide](./docs/sol_next.md) |
 | **WorkBuddy/CodeBuddy** | AI agent and coding assistant with custom OpenAI-compatible model configuration. | [Guide](./docs/workbuddy.md) |
 
 ## Resources
