@@ -43,6 +43,7 @@ Each guide walks through installation, configuration, and first run — so you c
 
 - [DeepSeek Platform](https://platform.deepseek.com/) — get an API key.
 - [DeepSeek API Docs](https://api-docs.deepseek.com/) — API reference and guides.
+- [ai-cloud-status-monitor-mcp](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp) - Zero-key MCP server for checking live status across AI model and cloud inference providers.
 
 ## Contributing
 
