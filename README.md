@@ -43,6 +43,7 @@ Each guide walks through installation, configuration, and first run — so you c
 
 - [DeepSeek Platform](https://platform.deepseek.com/) — get an API key.
 - [DeepSeek API Docs](https://api-docs.deepseek.com/) — API reference and guides.
+- [ap (Agentic Productivity CLI & MCP)](https://github.com/xgbtxy/ap) — open-source single-binary Rust CLI & MCP server for AI coding agents (AST code maps, symbol-level atomic edits, and 80-99% build/test log compression to reduce token overhead with DeepSeek models).
 
 ## Contributing
 
