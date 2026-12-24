@@ -2,6 +2,8 @@
 
 # Integrate with Reasonix
 
+> **Archived project (2026-11-12):** Reasonix's maintainers archived the upstream repository and discontinued the project on 2026-11-12. This guide is kept for historical reference only and is no longer maintained. Do not expect new releases, bug fixes, security updates, or support. See the [archived repository](https://github.com/esengine/DeepSeek-Reasonix) and its [final release](https://github.com/esengine/DeepSeek-Reasonix/releases/tag/studio-v2.61.0).
+
 Reasonix is a DeepSeek-native coding agent that runs in the terminal. It's designed around DeepSeek's API directly — cache-first loop, flash-first cost control, automatic tool-call repair — and talks to `api.deepseek.com` without a translation shim.
 
 #### 1. Install Node.js
