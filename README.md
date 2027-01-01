@@ -43,6 +43,7 @@ Each guide walks through installation, configuration, and first run — so you c
 
 - [DeepSeek Platform](https://platform.deepseek.com/) — get an API key.
 - [DeepSeek API Docs](https://api-docs.deepseek.com/) — API reference and guides.
+- [DeepSeek to PDF](https://neocortexai.in/deepseek-to-pdf) - Privacy-first Chrome extension to export DeepSeek AI conversations to clean PDF, Markdown, and JSON locally with zero server uploads.
 
 ## Contributing
 
